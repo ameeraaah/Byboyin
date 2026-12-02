@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amirat Alabi Olajumoke | Photographer, Videographer & Content Strategist</title>
+<style>
+:root{--bg:#f3eee5;--card:#fbf8f2;--ink:#2b2a26;--mut:#6d6a60;--sage:#5f7f62;--clay:#b8704f;--sky:#5f7f98;--line:#e1d9ca;--on:#fbf8f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1e1c;--card:#242927;--ink:#e9e3d6;--mut:#a7a395;--sage:#9bb59a;--clay:#d9a68b;--sky:#8fa8c0;--line:#333936;--on:#1b1e1c}}
+:root[data-theme="dark"]{--bg:#1b1e1c;--card:#242927;--ink:#e9e3d6;--mut:#a7a395;--sage:#9bb59a;--clay:#d9a68b;--sky:#8fa8c0;--line:#333936;--on:#1b1e1c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+.serif,h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 24px}
+nav b{font:italic 19px Georgia,serif;font-weight:400}nav div{display:flex;gap:20px}
+nav a{color:var(--mut);text-decoration:none;font-size:14px}nav a:hover{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hero{padding:72px 0 36px;display:grid;gap:28px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--sage)}
+h1{font-size:clamp(40px,8vw,84px);line-height:1.02;margin:10px 0 0;letter-spacing:-.02em}
+h1 i{color:var(--clay)}
+.lead{font-size:18px;color:var(--mut);max-width:560px;margin:0}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{padding:11px 20px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;background:none;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--ink);color:var(--bg)}
+h2{font-size:clamp(28px,4vw,40px);margin:0 0 6px}
+.sec{padding:56px 0 8px}.sub{color:var(--mut);margin:0 0 22px;max-width:560px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.filters button{font:600 13px inherit;font-family:inherit;padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--sage);border-color:var(--sage);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));grid-auto-rows:110px;gap:14px}
+.tile{all:unset;box-sizing:border-box;position:relative;border-radius:18px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#f4efe4;grid-row:span 3;transition:transform .25s}
+.tile:nth-child(3n+2){grid-row:span 4}.tile:nth-child(4n){grid-row:span 3}
+.tile[hidden]{display:none}
+.tile:hover,.tile:focus-visible{transform:translateY(-4px)}
+.tile:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,22,20,.62),rgba(20,22,20,0) 62%)}
+.tile>*{position:relative}
+.tile small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.tile h3{font-size:22px;margin:2px 0 0;line-height:1.15}
+.play{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(244,239,228,.22);display:flex;align-items:center;justify-content:center;font-size:12px}
+.g1{background:linear-gradient(145deg,#6f8d73,#3f5a50)}.g2{background:linear-gradient(145deg,#c58b6c,#7d4a3b)}.g3{background:linear-gradient(145deg,#7d97ad,#42596c)}
+.g4{background:linear-gradient(145deg,#b79c6e,#6b5a3a)}.g5{background:linear-gradient(145deg,#9a8399,#5a4658)}.g6{background:linear-gradient(145deg,#87a08f,#4a6559)}.g7{background:linear-gradient(145deg,#c9a07a,#8a5f45)}
+dialog{border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 32px);padding:28px}
+dialog::backdrop{background:rgba(15,17,16,.6)}
+dialog h3{font-size:28px;margin:4px 0 8px}dialog p{color:var(--mut)}
+.tag{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);margin:0 6px 6px 0}
+.collab{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.c h3{font-size:21px;margin:0 0 6px}.c p{margin:0;color:var(--mut);font-size:15px}
+.c .dot{width:10px;height:10px;border-radius:50%;display:block;margin-bottom:14px}
+.cta{margin:56px 0 0;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(28px,6vw,56px);text-align:center}
+.cta h2{font-size:clamp(30px,5vw,48px)}.cta p{color:var(--mut);max-width:480px;margin:8px auto 22px}
+.cta .btns{justify-content:center}
+footer{padding:36px 24px;text-align:center;color:var(--mut);font-size:13px}
+</style></head><body>
+<nav><b>Amirat Alabi</b><div><a href="#work">Work</a><a href="#collab">Collaborate</a><a href="#contact">Contact</a></div></nav>
+<div class="wrap">
+<header class="hero">
+<div><span class="eyebrow">Lagos · Photographer · Videographer · Content strategist</span>
+<h1>Stories worth <i>watching</i>, brands worth following.</h1></div>
+<p class="lead">I shoot, edit and strategise content for tech, Web3 and cybersecurity brands, and I build the communities that gather around them. Here is some of what I have made.</p>
+<div class="btns"><a class="btn p" href="#work">View the work</a><a class="btn" href="#collab">Let’s collaborate</a></div>
+</header>
+
+<section class="sec" id="work"><h2>Selected work</h2>
+<p class="sub">Campaigns, communities and content from the past few years. Tap any piece for the story behind it.</p>
+<div class="filters" role="group" aria-label="Filter work">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="video">Video</button><button aria-pressed="false" data-f="photo">Photo</button><button aria-pressed="false" data-f="social">Social &amp; strategy</button><button aria-pressed="false" data-f="events">Events &amp; community</button></div>
+<div class="grid" id="grid"></div></section>
+
+<section class="sec" id="collab"><h2>Open to collaborate</h2>
+<p class="sub">I work best with people who care about the story. Here is how we could work together.</p>
+<div class="collab">
+<div class="c"><span class="dot" style="background:var(--sage)"></span><h3>Brand content</h3><p>Photo and video for launches, campaigns and social channels, from concept and shot list to final edit.</p></div>
+<div class="c"><span class="dot" style="background:var(--clay)"></span><h3>Social strategy</h3><p>Content plans, community growth and storytelling for brands in tech, Web3 and security.</p></div>
+<div class="c"><span class="dot" style="background:var(--sky)"></span><h3>Events &amp; community</h3><p>Hosting, moderating and covering live spaces and events, on camera or behind it.</p></div>
+<div class="c"><span class="dot" style="background:var(--sage)"></span><h3>Creator collabs</h3><p>Joint content, shoots and ideas with fellow creators and small teams.</p></div>
+</div>
+<div class="cta" id="contact"><h2 class="serif">Have a story to tell?</h2><p>Tell me about your project, brand or idea. I read every message.</p>
+<div class="btns"><a class="btn p" href="mailto:amiratalabi@gmail.com?subject=Collaboration">Email me</a><a class="btn" href="tel:+2349033344061">+234 903 334 4061</a></div></div></section>
+</div>
+<footer>© 2026 Amirat Alabi Olajumoke · Lagos, Nigeria</footer>
+
+<dialog id="dlg"><small id="dk" class="eyebrow"></small><h3 id="dt"></h3><p id="dd"></p><div id="dg"></div><div class="btns" style="margin-top:14px"><button class="btn" id="cl">Close</button></div></dialog>
+<script>
+var W=[
+{n:"Hopeum community push",k:"Social & strategy",f:"social events",g:"g1",v:0,d:"Social media and community for a tech problem-solving project: content across all platforms, promotional events with the student community, and live spaces hosted on Telegram and X.",t:["2025 – Present","Community","Live spaces"]},
+{n:"CyAfrique stories",k:"Storytelling",f:"social",g:"g3",v:0,d:"Storytelling and social content for an African information security media outlet, making cybersecurity topics clear and engaging for a wide audience.",t:["2025 – 2026","Editorial","Infosec"]},
+{n:"Prodcademy learners",k:"Video · Community",f:"video social",g:"g2",v:1,d:"Short-form video and community engagement for a learning platform, plus customer relationship support for learners.",t:["2025 – Present","Short-form video","CRM"]},
+{n:"Brand shoots",k:"Photography · Video",f:"photo video",g:"g4",v:1,d:"Freelance photo and video for brands and creators, from concept and shot list to the final edit.",t:["From May 2026","Photography","Videography"]},
+{n:"AirCON in motion",k:"Video",f:"video social",g:"g6",v:1,d:"Mobile-shot video content and social assets made with the design team, helping grow the brand’s platforms.",t:["2023 – 2024","Mobile video","Design collab"]},
+{n:"BOFAB DAO live event",k:"Events",f:"events social",g:"g5",v:0,d:"Organised and moderated community events and spaces for a Web3 community, including an event with more than 200 attendees.",t:["2022 – 2023","200+ attendees","Web3"]},
+{n:"NALISS Media content",k:"Content",f:"social photo",g:"g7",v:0,d:"Created and scheduled content for multiple platforms and managed community interactions in the association’s voice.",t:["2020 – 2024","Content calendar","Community"]}];
+var G=document.getElementById("grid"),D=document.getElementById("dlg");
+W.forEach(function(w,i){var b=document.createElement("button");b.className="tile "+w.g;b.dataset.f=w.f;
+b.innerHTML=(w.v?'<span class="play" aria-hidden="true">▶</span>':'')+'<small></small><h3></h3>';
+b.querySelector("small").textContent=w.k;b.querySelector("h3").textContent=w.n;
+b.onclick=function(){dk.textContent=w.k;dt.textContent=w.n;dd.textContent=w.d;dg.innerHTML="";
+w.t.forEach(function(x){var s=document.createElement("span");s.className="tag";s.textContent=x;dg.appendChild(s)});D.showModal()};
+G.appendChild(b)});
+cl.onclick=function(){D.close()};D.addEventListener("click",function(e){if(e.target===D)D.close()});
+document.querySelectorAll(".filters button").forEach(function(b){b.onclick=function(){
+document.querySelectorAll(".filters button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+document.querySelectorAll(".tile").forEach(function(t){t.hidden=b.dataset.f!=="all"&&t.dataset.f.split(" ").indexOf(b.dataset.f)<0})}});
+</script></body></html>
